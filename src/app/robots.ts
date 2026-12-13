@@ -1,13 +1,13 @@
 ﻿import type { MetadataRoute } from "next";
 
-const BASE_URL = "https://www.your-domain.com";
+const BASE_URL = "https://mambatti-technologies.netlify.app";
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/admin/", "/api/"],
+      disallow: ["/api/"],
     },
     sitemap: `${BASE_URL}/sitemap.xml`,
     host: BASE_URL,
